@@ -1,0 +1,4 @@
+Allocated: 16, Unallocated: 8 (invalid rows: 0)
+exit_code=0
+expected: 0 16 8
+observed: 0 16 8

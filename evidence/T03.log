@@ -1,0 +1,10 @@
+REJECTED line 4: weight exceeds vehicle_capacity
+REJECTED line 5: weight must be an integer from 1 to 1000000
+Allocated: 2, Unallocated: 3 (invalid rows: 2)
+exit_code=2
+shipment_id,input_line,reason
+SYN-OVERROW,line 4,invalid: weight exceeds vehicle_capacity
+SYN-HUGE,line 5,invalid: weight must be an integer from 1 to 1000000
+SYN-OVER1,line 3,heavier than any vehicle in zone
+expected: 2 [SYN-EXACT SYN-OK] [SYN-OVERROW SYN-HUGE SYN-OVER1] 1
+observed: 2 [SYN-EXACT SYN-OK] [SYN-OVERROW SYN-HUGE SYN-OVER1] 1

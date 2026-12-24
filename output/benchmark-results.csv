@@ -1,0 +1,11 @@
+scenario,shipments,vehicles,median_seconds,allocated,unallocated,checks
+fixed_fleet,1000,3,0.002,16,984,PASS
+fixed_fleet,10000,3,0.011,16,9984,PASS
+fixed_fleet,100000,3,0.108,16,99984,PASS
+fixed_fleet,500000,3,0.960,16,499984,PASS
+fixed_fleet,1000000,3,1.395,16,999984,PASS
+growing_fleet,1000,198,0.003,947,53,PASS
+growing_fleet,5000,999,0.012,4776,224,PASS
+growing_fleet,10000,1998,0.032,9546,454,PASS
+growing_fleet,20000,3999,0.100,19094,906,PASS
+growing_fleet,50000,9999,0.565,47664,2336,PASS

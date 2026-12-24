@@ -1,0 +1,6 @@
+shipment_id,zone,weight,priority,vehicle_capacity
+SYN-EXACT,A,50,high,90
+SYN-OVER1,B,51,high,90
+SYN-OVERROW,C,41,high,40
+SYN-HUGE,C,99999999,high,90
+SYN-OK,C,5,low,40

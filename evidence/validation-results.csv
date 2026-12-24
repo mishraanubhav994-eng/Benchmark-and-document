@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,exit 0; 16 allocated; 8 unallocated,0 16 8,PASS,evidence/T01.log
+T02,Empty input,exit 1; empty-file error,1 1,PASS,evidence/T02.log
+T03,Oversized items,exit 2; 50 fits; 51 and over-row and huge items reported,2 [SYN-EXACT SYN-OK] [SYN-OVERROW SYN-HUGE SYN-OVER1] 1,PASS,evidence/T03.log
+T04,Missing file,exit 1; cannot-open error,1 1,PASS,evidence/T04.log
